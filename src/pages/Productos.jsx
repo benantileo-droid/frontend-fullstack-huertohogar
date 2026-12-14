@@ -26,7 +26,7 @@ export default function Productos({
     ➕ Nuevo producto
   </button>
 )}
-<div className="d-flex gap-2 mb-4">
+<div className="d-flex flex-wrap gap-2 mb-4">
     {['Todas', ...categorias.map((c) => c.nombre)].map((cat) => (
     <button
       key={cat}
