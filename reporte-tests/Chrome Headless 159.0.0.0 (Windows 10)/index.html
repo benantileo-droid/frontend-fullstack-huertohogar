@@ -115,6 +115,27 @@ body { background-color: #eeeeee; padding: 0; margin: 5px; overflow-y: scroll; }
   
   
     <div class="suite passed">
+      <span class="description">Pruebas de Carrito</span>
+    
+      <div class="specSummary passed">
+      <span class="description">9. Debe llamar a aumentar cantidad al presionar +</span>
+      </div>
+    
+      <div class="specSummary passed">
+      <span class="description">8. Debe calcular correctamente el total del carrito</span>
+      </div>
+    
+      <div class="specSummary passed">
+      <span class="description">10. Debe llamar a eliminar con el ID del producto</span>
+      </div>
+    
+      <div class="specSummary passed">
+      <span class="description">7. Debe mostrar mensaje cuando el carrito está vacío</span>
+      </div>
+    
+    </div>
+  
+    <div class="suite passed">
       <span class="description">useProductosApi - Consultas a Spring Boot</span>
     
       <div class="specSummary passed">
@@ -126,15 +147,32 @@ body { background-color: #eeeeee; padding: 0; margin: 5px; overflow-y: scroll; }
       </div>
     
       <div class="specSummary passed">
-      <span class="description">17. Debe mostrar un error si falla la API</span>
-      </div>
-    
-      <div class="specSummary passed">
       <span class="description">16. Debe aceptar una lista vacía</span>
       </div>
     
       <div class="specSummary passed">
       <span class="description">15. Debe cargar productos desde la API</span>
+      </div>
+    
+      <div class="specSummary passed">
+      <span class="description">17. Debe mostrar un error si falla la API</span>
+      </div>
+    
+    </div>
+  
+    <div class="suite passed">
+      <span class="description">Pruebas de ProductCard</span>
+    
+      <div class="specSummary passed">
+      <span class="description">5. Debe agregar el producto al carrito al hacer clic</span>
+      </div>
+    
+      <div class="specSummary passed">
+      <span class="description">4. Debe mostrar el nombre y precio del producto</span>
+      </div>
+    
+      <div class="specSummary passed">
+      <span class="description">6. Debe mostrar Editar y Eliminar cuando está en modo Admin</span>
       </div>
     
     </div>
@@ -157,15 +195,6 @@ body { background-color: #eeeeee; padding: 0; margin: 5px; overflow-y: scroll; }
     </div>
   
     <div class="suite passed">
-      <span class="description">Carrito - Interacciones</span>
-    
-      <div class="specSummary passed">
-      <span class="description">14. Debe ejecutar onDecrease con el ID del producto</span>
-      </div>
-    
-    </div>
-  
-    <div class="suite passed">
       <span class="description">Cobertura</span>
     
       <div class="specSummary passed">
@@ -175,7 +204,37 @@ body { background-color: #eeeeee; padding: 0; margin: 5px; overflow-y: scroll; }
     </div>
   
     <div class="suite passed">
+      <span class="description">Carrito - Interacciones</span>
+    
+      <div class="specSummary passed">
+      <span class="description">14. Debe ejecutar onDecrease con el ID del producto</span>
+      </div>
+    
+    </div>
+  
+    <div class="suite passed">
+      <span class="description">ProductCard - Acciones administrativas</span>
+    
+      <div class="specSummary passed">
+      <span class="description">13. Debe ocultar botones administrativos en modo cliente</span>
+      </div>
+    
+      <div class="specSummary passed">
+      <span class="description">12. Debe ejecutar onDelete al presionar Eliminar</span>
+      </div>
+    
+      <div class="specSummary passed">
+      <span class="description">11. Debe ejecutar onEdit al presionar Editar</span>
+      </div>
+    
+    </div>
+  
+    <div class="suite passed">
       <span class="description">AuthContext - Autenticacion JWT</span>
+    
+      <div class="specSummary passed">
+      <span class="description">20. Debe iniciar sin sesion cuando no existe JWT</span>
+      </div>
     
       <div class="specSummary passed">
       <span class="description">23. Debe cerrar sesion y eliminar el token</span>
@@ -186,70 +245,11 @@ body { background-color: #eeeeee; padding: 0; margin: 5px; overflow-y: scroll; }
       </div>
     
       <div class="specSummary passed">
-      <span class="description">21. Debe iniciar sesion y guardar un JWT valido</span>
-      </div>
-    
-      <div class="specSummary passed">
       <span class="description">22. Debe reconocer CLIENTE, VENDEDOR y ADMIN</span>
       </div>
     
       <div class="specSummary passed">
-      <span class="description">20. Debe iniciar sin sesion cuando no existe JWT</span>
-      </div>
-    
-    </div>
-  
-    <div class="suite passed">
-      <span class="description">ProductCard - Acciones administrativas</span>
-    
-      <div class="specSummary passed">
-      <span class="description">11. Debe ejecutar onEdit al presionar Editar</span>
-      </div>
-    
-      <div class="specSummary passed">
-      <span class="description">12. Debe ejecutar onDelete al presionar Eliminar</span>
-      </div>
-    
-      <div class="specSummary passed">
-      <span class="description">13. Debe ocultar botones administrativos en modo cliente</span>
-      </div>
-    
-    </div>
-  
-    <div class="suite passed">
-      <span class="description">Pruebas de ProductCard</span>
-    
-      <div class="specSummary passed">
-      <span class="description">5. Debe agregar el producto al carrito al hacer clic</span>
-      </div>
-    
-      <div class="specSummary passed">
-      <span class="description">6. Debe mostrar Editar y Eliminar cuando está en modo Admin</span>
-      </div>
-    
-      <div class="specSummary passed">
-      <span class="description">4. Debe mostrar el nombre y precio del producto</span>
-      </div>
-    
-    </div>
-  
-    <div class="suite passed">
-      <span class="description">Pruebas de Carrito</span>
-    
-      <div class="specSummary passed">
-      <span class="description">9. Debe llamar a aumentar cantidad al presionar +</span>
-      </div>
-    
-      <div class="specSummary passed">
-      <span class="description">10. Debe llamar a eliminar con el ID del producto</span>
-      </div>
-    
-      <div class="specSummary passed">
-      <span class="description">7. Debe mostrar mensaje cuando el carrito está vacío</span>
-      </div>
-    
-      <div class="specSummary passed">
-      <span class="description">8. Debe calcular correctamente el total del carrito</span>
+      <span class="description">21. Debe iniciar sesion y guardar un JWT valido</span>
       </div>
     
     </div>

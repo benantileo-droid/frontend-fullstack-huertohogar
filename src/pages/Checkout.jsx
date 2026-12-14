@@ -54,7 +54,7 @@ export default function Checkout({
   const navigate = useNavigate();
 
   const { usuarioActual, autenticado } = useAuth();
-
+  const [resultadoPago, setResultadoPago] = useState("APROBADO");
   const [datos, setDatos] = useState({
     nombre:
       usuarioActual?.nombre?.includes("@")
@@ -183,6 +183,7 @@ export default function Checkout({
           productoId: producto.id,
           cantidad: producto.cantidad,
         })),
+      resultadoPago,
       };
 
       const respuesta = await api.post(
@@ -221,7 +222,11 @@ export default function Checkout({
         })),
         total: boleta.total,
       };
-
+      if (boleta.estado === "RECHAZADA") {
+        localStorage.setItem("ordenFallida", JSON.stringify(orden));
+        navigate("/compra-fallida");
+        return;
+      }
       // Conservar temporalmente la información
       // para mostrar la confirmación de pedido.
       try {
@@ -318,9 +323,7 @@ export default function Checkout({
               )}
 
               <div className="alert alert-info">
-                El pedido quedará en estado{" "}
-                <strong>PENDIENTE</strong>.
-                Este formulario no procesa pagos reales.
+                El pago es simulado, no se cobra dinero real.
               </div>
 
               {/* RESUMEN DEL CARRITO */}
@@ -542,7 +545,21 @@ export default function Checkout({
                   </option>
                 </select>
               </div>
-
+              <div className="mb-4">
+                <label htmlFor="resultadoPago" className="form-label fw-semibold">
+                  Simulación de pago
+                </label>
+                <select
+                   id="resultadoPago"
+                  className="form-select"
+                  value={resultadoPago}
+                  onChange={(e) => setResultadoPago(e.target.value)}
+                  disabled={cargando}
+                >
+                  <option value="APROBADO">Pago aprobado</option>
+                  <option value="RECHAZADO">Pago rechazado</option>
+               </select>
+              </div>
               <div className="text-end">
                 <button
                   type="button"
