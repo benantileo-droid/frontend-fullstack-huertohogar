@@ -378,7 +378,7 @@ export default function App() {
       {/* ==================================== */}
 
       {!esRutaAdmin && (
-
+        <header className="sticky-top d-print-none">
         <nav className="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow-sm d-print-none">
 
           <div className="container-fluid px-4">
@@ -568,6 +568,7 @@ export default function App() {
           </div>
 
         </nav>
+      </header>
 
       )}
 
